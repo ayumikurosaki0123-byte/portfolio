@@ -1,0 +1,382 @@
+@charset "utf-8";
+/* ==================================================
+   カラー
+   lightblue: #CEE2DF
+　　darkblue: #00213B
+　　black: #150201
+   ================================================== */
+
+/* ==================================================
+   共通
+   ================================================== */
+*, ::before, ::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+img {
+  vertical-align: top;
+  max-width: 100%;
+  height: auto;
+}
+body {
+  line-height: 1.8;
+  color: #150201;
+  font-family: "M PLUS 1", Arial, sans-serif;
+}
+a {
+  text-decoration: none;
+  color: #150201;
+}
+h1 {
+  color: #CEE2DF;
+  font-size: 24px;
+}
+h2 {
+  color: #00213B;
+  font-size: 48px;
+  text-align: center;
+  margin-bottom: 70px;
+}
+h1, h2, a {
+  letter-spacing: 0.05em;
+}
+html {
+  scroll-padding-top: 100px;
+  scroll-behavior: smooth;
+}
+section {
+  margin: 0 auto 100px;
+  padding: 0 20px;
+  max-width: 1240px;
+}
+.box {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+/* ==================================================
+   ヘッダー
+   ================================================== */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+  align-items: center;
+  background-color: #00213B;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.5);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1;  
+}
+h1 {
+  margin: 13px 0;
+}
+.nav, .footer_nav {
+  display: flex;
+  list-style-type: none;
+}
+.nav a, .footer_nav a  {
+  padding: 10px 20px;
+  color: #CEE2DF;
+}
+.nav a:hover, .footer_nav a:hover {
+  text-decoration: none;
+  border-bottom: 2px solid #CEE2DF;
+}
+h1 a:hover {
+  text-decoration: none;
+}
+h1 a {
+  color: #CEE2DF;
+}
+.nav-button {
+  border: none;
+  background-color: transparent;
+}
+/* ==================================================
+   mv
+   ================================================== */
+.mv {
+  background-color: #CEE2DF;
+  height: 700px;
+  margin-top: 70px;
+  margin-bottom: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #00213B;
+}
+.mv p {
+  text-align: center
+}
+.mv h2 {
+  font-size: 64px;
+  line-height: 1;
+  margin-bottom: 0px;
+}
+.mv h3 {
+  font-size: 24px;
+  margin-bottom: 70px;
+}
+/* ==================================================
+   WORKS
+   ================================================== */
+.works h3 {
+  font-size: 18px;
+}
+.works p {
+  font-size: 12px;
+}
+.works img {
+  margin-bottom: 20px;
+}
+.works a {
+  display: block;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+.works a:hover {
+  opacity: 0.75;
+  transform: translateY(-5px);
+}
+.sp {
+  display: none;
+}
+/* ==================================================
+   SKILL
+   ================================================== */
+.skill .box {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+.skill .content {
+  display: flex;
+  align-items: flex-start;
+}
+.skill img {
+  margin-right: 20px;
+}
+.experience::after {
+  content: "実務経験あり";
+  display: inline-block;
+  font-size: 12px;
+  color: #fff;
+  background-color: #00213B;
+  padding: 0px 6px;
+  margin-left: 10px;
+  vertical-align: middle;
+  font-weight: normal;
+}
+/* ==================================================
+   ABOUT
+   ================================================== */
+.about .box img {
+  width: 40%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
+  flex-shrink: 1;
+}
+.about .box {
+  align-items: flex-start;
+}
+.about h3 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+.about h4 {
+  margin-top: 40px;
+  margin-bottom: 12px;
+  padding: 0 12px;
+  background-color: #CEE2DF;
+  display: inline-block;
+  color: #00213B
+}
+.about span {
+  font-size: 14px;
+  font-weight: normal;
+}
+/* ==================================================
+   フッター
+   ================================================== */
+footer {
+  background-color: #00213B;
+  text-align: center;
+}
+footer .footer_nav a:hover {
+  border-bottom: none;
+  text-decoration: underline;
+}
+footer .footer_nav {
+  padding-top: 40px;
+  justify-content: center;
+}
+footer .copyright {
+  font-size: 12px;
+  color: #CEE2DF;
+  padding-bottom: 40px;
+  margin-top: 40px;
+}
+/* ==================================================
+   レスポンシブ
+   ================================================== */
+/* ビューポートの幅が 700px 以下の場合 */
+@media (max-width: 700px) {
+  /* ==================================================
+   common_sp
+   ================================================== */
+  h2 {
+    margin-bottom: 50px;
+    font-size: 32px;
+  }
+  .work_lc h2 {
+    font-size: 24px;
+  }
+  /* ==================================================
+   ヘッダー（ハンバーガーメニュー）
+   ================================================== */
+  .nav-button {
+    width: 60px;
+    height: 50px;
+    border: none;
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    z-index: 2;
+    background-color: #00213B;
+  }
+  .nav-button span {
+    width: 30px;
+    height: 2px;
+    background-color: #CEE2DF;
+    position: absolute;
+    left: 14px;
+  }
+  .nav-button span:nth-child(1) {
+    top: 12px;
+  }
+  
+  .nav-button span:nth-child(2) {
+    top: 23px;
+  }
+  
+  .nav-button span:nth-child(3) {
+    top: 34px;
+  }
+  nav {
+    position: fixed;
+    top: 0;
+    left: 100%;
+    background-color: #00213B;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    transition: 0.3s;
+    overflow-y: auto;
+  }
+
+  nav .nav {
+    display: block;
+    padding-top: 100px;
+  }
+  nav a {
+    display: block;
+    font-size: 30px;
+    padding: 20px 0;
+    text-align: center;
+  }
+  .nav a:hover {
+    border-bottom: none;
+    color: #fff
+  }
+  nav ul li {
+    margin-bottom: 50px;
+  }
+  .menu-open nav {
+    left: 0;
+  }
+  .menu-open .nav-button span:nth-child(1) {
+    top: 23px;
+    transform: rotate(45deg);
+  }
+
+  .menu-open .nav-button span:nth-child(2) {
+    width: 0;
+    left: 50%;
+  }
+
+  .menu-open .nav-button span:nth-child(3) {
+    top: 23px;
+    transform: rotate(-45deg);
+  }
+  .nav-button span {
+    transition: 0.3s;
+  }
+  /* ==================================================
+     mv
+     ================================================== */
+  .mv {
+    height: 600px;
+    margin-bottom: 70px;
+  }
+  .mv h2 {
+    font-size: 48px;
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+  .mv h3 {
+    font-size: 18px;
+    margin-bottom: 50px;
+  }
+  .mv p {
+    font-size: 14px;
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+  .sp {
+    display: inline;
+  }
+  /* ==================================================
+     works
+     ================================================== */
+  .works .box {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  /* ==================================================
+     SKILL
+     ================================================== */
+  .skill .box {
+    display: block;
+  }
+  .skill .content {
+    margin-bottom: 40px;
+  }
+  .skill img {
+    width: 70px;
+    height: auto;
+  }
+  /* ==================================================
+     ABOUT
+     ================================================== */
+  .about .box {
+    display: block;
+    text-align: center;
+  }
+  .about p {
+    text-align: left;
+  }
+  .about .content_txt h4 {
+    display: table;
+    margin-left: 0;
+    margin-right: auto;
+    text-align: left;
+  }
+  .about img {
+    margin-bottom: 30px;
+  }
+}
